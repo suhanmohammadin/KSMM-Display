@@ -118,14 +118,14 @@
         </div>
       </div>
 
-      <!-- Center: Prominent Emerald & Gold "100% HALAL CERTIFIED • حلال" Badge -->
+      <!-- Center: Prominent Emerald & Gold "100% HALAL  • حلال" Badge -->
       <div class="halal-shimmer relative overflow-hidden flex items-center gap-2.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl bg-gradient-to-r from-emerald-950/95 via-emerald-900/85 to-emerald-950/95 border border-emerald-400/50 shadow-lg shadow-emerald-950/60">
         <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-800 border-2 border-brand-gold flex items-center justify-center shrink-0 shadow-inner">
           <span class="text-base sm:text-lg font-bold text-white leading-none" dir="rtl" lang="ar">حلال</span>
         </div>
         <div class="leading-tight">
           <div id="headerHalalBadge" class="text-xs sm:text-sm font-black uppercase tracking-wider text-brand-gold">
-            100% HALAL CERTIFIED
+            100% HALAL 
           </div>
           <div class="text-[10px] sm:text-[11px] font-semibold text-emerald-200 tracking-wide">
             Fresh Cuts • Every Day
@@ -695,7 +695,7 @@ service cloud.firestore {
         { id: 'chicken',  label: '1. Chicken & Poultry' },
         { id: 'mutton',   label: '2. Mutton & Goat' },
         { id: 'specials', label: "3. Today's Specials" },
-        { id: 'halal',    label: '4. 100% Halal Certified' },
+        { id: 'halal',    label: '4. 100% Halal ' },
         { id: 'about',    label: '5. About & Contact' }
       ];
 
@@ -715,15 +715,15 @@ service cloud.firestore {
           name: 'KS MEATS',
           tagline: 'KS MEAT MART • Fresh Everyday',
           currency: '₹',
-          halalBadgeText: '100% HALAL CERTIFIED',
-          halalCertNo: 'HALAL-IND-2026-KS8842',
-          halalAuthority: 'Jamiat Ulama-i-Hind Halal Trust',
+          halalBadgeText: '100% HALAL ',
+          halalCertNo: 'KS Meat Mart',
+          halalAuthority: 'Fresh Cuts • Every Day',
           aboutUs: 'KS Meat Mart by AK Farms — your trusted wholesale & retail destination for 100%  Halal farm-fresh chicken, tender goat mutton, and farm eggs. Hygienically cut on stainless steel counters with accurate digital weighing. Bulk, wedding & party orders welcome!',
           hours: '6:30 AM – 10:00 PM Daily',
           phone: '+91 928 111 3799',
           address: 'OU Colony, Shaikpet, Hyderabad, Telangana'
         },
-        ticker: '✅ 100%  Halal Certified Meat • 🍗 KS Meat Mart by AK Farms — Wholesale & Retail Chicken, Mutton & Eggs • 🔥 Check Out Today\'s Family Combo Offers • 📞 Call or WhatsApp +91 928 111 3799 for Bulk, Party & Home Delivery Orders!',
+        ticker: '✅ 100%  Halal  Meat • 🍗 KS Meat Mart by AK Farms — Wholesale & Retail Chicken, Mutton & Eggs • 🔥 Check Out Today\'s Family Combo Offers • 📞 Call or WhatsApp +91 928 111 3799 for Bulk, Party & Home Delivery Orders!',
         products: [
           // Slide 1: Chicken & Poultry
           { id: 'c1', category: 'chicken', name: 'Skinless Chicken', cut: 'Fresh Curry Cut • స్కిన్ లెస్ చికెన్', price: 240, unit: '/ kg', soldOut: false },
@@ -1238,7 +1238,7 @@ service cloud.firestore {
               <div class="w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-gradient-to-br from-emerald-500 via-emerald-700 to-emerald-950 border-4 border-brand-gold shadow-[0_0_50px_rgba(16,185,129,0.35)] flex flex-col items-center justify-center p-4">
                 <span class="text-5xl sm:text-6xl font-bold text-white leading-none" dir="rtl" lang="ar">حلال</span>
                 <span class="font-display text-lg sm:text-xl font-bold uppercase tracking-widest text-brand-gold mt-2">100% HALAL</span>
-                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-200">CERTIFIED</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-200"></span>
               </div>
               <h2 class="font-display text-2xl sm:text-3xl font-bold uppercase tracking-wider text-white mt-5">${esc(state.store.halalBadgeText)}</h2>
               <p class="text-sm text-emerald-300 font-semibold mt-1">${esc(state.store.halalAuthority)}</p>
@@ -1443,7 +1443,7 @@ service cloud.firestore {
         document.title = state.store.name + ' — Live Digital Display Monitor';
 
         const tickerTrack = document.getElementById('tickerTrack');
-        const txt = esc(state.ticker || 'Welcome to KS MEATS — 100% Halal Certified!');
+        const txt = esc(state.ticker || 'Welcome to KS MEATS — 100% Halal !');
         tickerTrack.innerHTML = `<span class="pr-16">${txt}</span><span class="pr-16">${txt}</span>`;
       }
 
@@ -1953,7 +1953,7 @@ service cloud.firestore {
 
         state.store.name = document.getElementById('inputStoreName').value.trim() || 'KS MEATS';
         state.store.tagline = document.getElementById('inputTagline').value.trim();
-        state.store.halalBadgeText = document.getElementById('inputHalalBadge').value.trim() || '100% HALAL CERTIFIED';
+        state.store.halalBadgeText = document.getElementById('inputHalalBadge').value.trim() || '100% HALAL ';
         state.store.halalCertNo = document.getElementById('inputHalalCertNo').value.trim();
         state.store.halalAuthority = document.getElementById('inputHalalAuthority').value.trim();
         state.store.hours = document.getElementById('inputHours').value.trim();
