@@ -281,7 +281,7 @@
 
 
   <!-- =====================================================================
-       MODAL 1: PIN ENTRY MODAL (Default PIN: 1234)
+       MODAL 1: PIN ENTRY MODAL (Default PIN: 1191)
        ===================================================================== -->
   <div id="pinModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
     <div class="w-full max-w-sm bg-brand-panel border border-white/15 rounded-3xl shadow-2xl overflow-hidden">
@@ -292,7 +292,7 @@
           </svg>
         </div>
         <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-white">Admin Access</h3>
-        <p class="text-xs text-slate-400 mt-1">Enter 4-digit PIN (Default: 1234)</p>
+        <p class="text-xs text-slate-400 mt-1">Enter 4-digit PIN (Default: 0000)</p>
 
         <div id="pinDots" class="flex items-center justify-center gap-3 mt-5">
           <span class="pin-dot w-4 h-4 rounded-full border-2 border-slate-500 transition-all"></span>
@@ -645,7 +645,7 @@ service cloud.firestore {
               </button>
             </div>
             <div id="resetConfirmBox" class="hidden p-3 rounded-xl bg-red-950/70 border border-red-500/40 flex flex-wrap items-center justify-between gap-2">
-              <span class="text-xs text-red-200 font-medium">Restore all default KS MEATS data &amp; reset PIN to 1234?</span>
+              <span class="text-xs text-red-200 font-medium">Restore all default KS MEATS data &amp; reset PIN to 1191?</span>
               <div class="flex gap-2">
                 <button type="button" id="btnCancelReset" class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-bold text-white">Cancel</button>
                 <button type="button" id="btnConfirmReset" class="px-2.5 py-1 rounded-lg bg-red-600 text-xs font-bold text-white">Yes, Reset</button>
